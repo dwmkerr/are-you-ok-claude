@@ -58,4 +58,6 @@ The patterns are now baked into a security agent, but it shows the bias of model
 
 ![Security Theatre](./images/security-theatre.png)
 
+Note: Claude Opus 4.6 1M context window
+
 [Full writeup](./docs/security-theatre.md)
